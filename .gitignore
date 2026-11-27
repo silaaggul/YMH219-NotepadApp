@@ -1,0 +1,35 @@
+## Visual Studio / .NET derleme çıktıları ve kişisel dosyalar
+.vs/
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+## Derleme / test / paket çıktıları
+*.log
+*.tmp
+TestResults/
+*.nupkg
+publish/
+.idea/
+*.DotSettings.user
+
+## Not defteri uygulamasının kişisel veri dosyaları (yanlışlıkla eklenmesin)
+notlar.json
+notlar.json.tmp
+notlar.json.bozuk-*
+
+## İşletim sistemi dosyaları
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
