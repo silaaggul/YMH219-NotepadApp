@@ -85,9 +85,11 @@ YMH219-NotepadApp/
 
 ## Ekran Görüntüleri
 
-| Not listesi ve düzenleme ekranı | Arama ve biçimlendirme |
-|---|---|
-| ![Ekran 1](docs/screenshots/ekran-1.png) | ![Ekran 2](docs/screenshots/ekran-2.png) |
+<img width="991" height="652" alt="WhatsApp Image 2026-11-27 at 21 03 48" src="https://github.com/user-attachments/assets/6dbfac7c-1eae-46f5-910e-dae91f58938a" />
+
+
+<img width="994" height="636" alt="WhatsApp Image 2026-11-27 at 21 03 48 (1)" src="https://github.com/user-attachments/assets/73e9f243-ef0f-49bd-b314-ae221951fce6" />
+
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
