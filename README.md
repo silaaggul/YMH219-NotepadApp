@@ -43,7 +43,7 @@ Notlar şu dosyada tutulur: `%AppData%\YMH219-NotepadApp\notlar.json`
 ## Uygulamanın Temel Özellikleri
 
 - **Not ekleme:** Başlık + içerikten oluşan yeni not (Ctrl+N, Kaydet: Ctrl+S).
-- **Listeleme:** Notlar, son düzenlenme tarihine göre sıralı olarak solda listelenir.
+- **Listeleme:** Notlar, son düzenlenme tarihine göre sıralı olarak solda listelenir
 - **Düzenleme:** Listeden bir not seçilip düzenlenir ve kaydedilir.
 - **Silme:** Onay penceresiyle kalıcı silme.
 - **Kalıcı saklama:** Notlar JSON dosyasına serileştirilir; uygulama açılırken otomatik yüklenir. Ekleme, güncelleme ve silme sonrası dosya hemen güncellenir.
