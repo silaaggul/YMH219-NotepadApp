@@ -2,7 +2,7 @@
 
 **Nesne Tabanlı Programlama (YMH 219) — Ek Uygulama Ödevi**
 
-Notları bilgisayarda **kalıcı** olarak saklayan bir Windows Forms not defteri uygulaması. Notlar bir `Not` sınıfı ve `List<Not>` koleksiyonuyla yönetilir; `System.Text.Json` ile **serileştirilerek** bir JSON dosyasına yazılır ve uygulama açıldığında **otomatik geri yüklenir**. Uygulama kapatılıp açılsa bile notlar korunur.
+Notları bilgisayarda **kalıcı** olarak saklayan bir Windows Forms not defteri uygulaması. Notlar bir `Not` sınıfı ve `List<Not>` koleksiyonuyla yönetilir; `System.Text.Json` ile **serileştirilerek** bir JSON dosyasına yazılır ve uygulama açıldığında **otomatik geri yüklenir**. Uygulama kapatılıp açılsa bile notlar korunur
 
 ## Projenin Amacı
 
