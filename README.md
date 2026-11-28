@@ -18,7 +18,7 @@ Dosya işlemleri (File I/O) ve nesne serileştirme (serialization) konularını,
 | `System.Text.Json` | `List<Not>` nesnelerini JSON'a serileştirme / JSON'dan geri yükleme |
 | Visual Studio 2022+ | Geliştirme ortamı |
 
-**NuGet paketi:** Harici bir NuGet paketi kullanılmamıştır. `System.Text.Json` .NET ile birlikte gelir.
+**NuGet paketi:** Harici bir NuGet paketi kullanılmamıştır. `System.Text.Json` .NET ile birlikte gelir
 
 ## Kurulum ve Çalıştırma Adımları
 
