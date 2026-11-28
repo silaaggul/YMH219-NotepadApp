@@ -6,7 +6,7 @@ Notları bilgisayarda **kalıcı** olarak saklayan bir Windows Forms not defteri
 
 ## Projenin Amacı
 
-Dosya işlemleri (File I/O) ve nesne serileştirme (serialization) konularını, form kontrolleri, sınıf/koleksiyon kullanımı ve hata yönetimiyle birlikte uygulamalı olarak göstermek.
+Dosya işlemleri (File I/O) ve nesne serileştirme (serialization) konularını, form kontrolleri, sınıf/koleksiyon kullanımı ve hata yönetimiyle birlikte uygulamalı olarak göstermek
 
 ## Kullanılan Teknolojiler / NuGet Paketleri
 
