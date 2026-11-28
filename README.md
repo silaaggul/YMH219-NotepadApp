@@ -27,7 +27,7 @@ Dosya işlemleri (File I/O) ve nesne serileştirme (serialization) konularını,
 ### Visual Studio ile
 1. Depoyu klonlayın: `git clone https://github.com/<kullanici-adi>/YMH219-NotepadApp.git`
 2. `YMH219-NotepadApp.sln` dosyasını Visual Studio'da açın.
-3. `F5` (veya **Hata Ayıklamayı Başlat**) ile çalıştırın. NuGet geri yükleme otomatik yapılır.
+3. `F5` (veya **Hata Ayıklamayı Başlat**) ile çalıştırın. NuGet geri yükleme otomatik yapılır
 
 ### Komut satırı ile
 ```bash
